@@ -1,0 +1,21 @@
+# build artifacts
+out/
+build/
+*.obj
+*.pdb
+*.ilk
+*.log
+*.exe
+*.dll
+*.lib
+*.exp
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.vs/
+.vscode/
+
+# python
+__pycache__/
